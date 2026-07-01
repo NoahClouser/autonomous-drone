@@ -1,0 +1,28 @@
+# ROS2 / colcon build artifacts
+build/
+install/
+log/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# C++ / editors
+*.o
+*.so
+*.out
+.vscode/
+.idea/
+compile_commands.json
+
+# ML weights (keep repo light; document how to fetch in README)
+*.pt
+*.onnx
+*.engine
+
+# OS
+.DS_Store
+Thumbs.db
